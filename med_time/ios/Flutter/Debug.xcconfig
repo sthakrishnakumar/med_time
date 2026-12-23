@@ -1,0 +1,4 @@
+#include "Generated.xcconfig"
+// Xcode 27 passes a quoted list to Flutter's framework preparation script.
+// Build a single simulator slice on Apple Silicon. Device builds are unaffected.
+ARCHS[sdk=iphonesimulator*] = arm64
